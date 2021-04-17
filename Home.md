@@ -1,0 +1,3 @@
+Welcome to the Kraken2Analyzer wiki!
+
+I developed this tool for my undergraduate bioinformatics course.  The Unit 2 project asks students to find two samples from the American Gut Project on Biosample to analyze and compare.  FASTQ files are ported into Galaxy's public instance, usegalaxy.org, and filtered to approximately the same number of reads.  The filtered FASTQ files are then classified using Kraken2 and students compare the different 16S database options to find the highest percentage of classified reads.  The Kraken2 report is downloaded from Galaxy and read into this website for an easy, programming free analysis of the diversity in the microbiome sample.  
